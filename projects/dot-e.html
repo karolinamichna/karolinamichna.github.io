@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOT-E — A Robot with a Voice — Karolina Michna</title>
+  <meta name="description" content="DOT-E is a metre-tall, 3D-printed droid for whom I developed the conversational software. Her repertoire includes answering questions, telling questionable jokes and opening an impressive proportion of her sentences with “Oh, honey.”">
+  <meta name="author" content="Karolina Michna">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='600' fill='%23ffffff'%3EKM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="../index.html#home" class="nav-logo" aria-label="Karolina Michna — home">
+        <span class="nav-logo-mark">KM</span>
+        <span class="nav-logo-text">Karolina Michna</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+        <li><a href="../index.html#about" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="../index.html#research" class="nav-link">Research</a></li>
+        <li><a href="../index.html#education" class="nav-link">Education</a></li>
+        <li><a href="../index.html#awards" class="nav-link">Awards</a></li>
+        <li><a href="../index.html#art" class="nav-link">Art</a></li>
+        <li><a href="../index.html#cv" class="nav-link">Resume</a></li>
+        <li><a href="../index.html#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="detail">
+    <div class="container detail-container">
+
+      <a href="../index.html#projects" class="detail-back">← Back to projects</a>
+
+      <header class="detail-head">
+        <p class="card-meta">Robotics · Conversational AI · 2026</p>
+        <h1 class="detail-title">DOT-E — A Robot with a Voice</h1>
+        <p class="detail-lead">DOT-E is a metre-tall, 3D-printed droid for whom I developed the conversational software. Her repertoire includes answering questions, telling questionable jokes and opening an impressive proportion of her sentences with “Oh, honey.”</p>
+        <ul class="tags"><li>Raspberry Pi</li><li>Speech &amp; AI APIs</li><li>Software Development</li><li>Conversational AI</li></ul>
+      </header>
+
+      <figure class="detail-hero"><img src="../images/project-5-1.jpg" alt="Karolina holding DOT-E, a 3D-printed robot with a red and grey dome head" width="1383" height="1800" class="is-portrait"></figure>
+
+      <article class="detail-body">
+        <section class="detail-block">
+          <h2>Overview</h2>
+          <p>Physically, DOT-E is a Star Wars-inspired, 3D-printed pit droid. My contribution was her software: a Raspberry Pi-based system that receives spoken input, generates a response through AI APIs and reads it back through a speaker. I also shaped the style of her responses, which is arguably where things became most interesting.</p>
+        </section>
+        <section class="detail-block">
+          <h2>The Droid</h2>
+          <p>DOT-E's body was 3D printed from a modified Droid Division design, with channels for wiring and articulated joints. Her metallic-grey and red finish gives her the appearance of a rather industrious little droid. The eye is, somewhat less technologically, a Pringles lid.</p>
+          <figure class="detail-figure"><img src="../images/details/dote-parts.jpg" alt="DOT-E’s 3D-printed parts laid out after being painted red and metallic grey" width="1600" height="900" loading="lazy"></figure>
+          <p>The upper and lower halves can be separated for transport, while screws secure the joints.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 0.562 1 0;"><img src="../images/details/dote-unpainted.jpg" alt="DOT-E assembled in unpainted white plastic, standing on a lab table" width="900" height="1600" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 0.562 1 0;"><img src="../images/details/dote-head.jpg" alt="DOT-E’s painted dome head and eye resting on an outdoor table" width="900" height="1600" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="detail-block">
+          <h2>Giving Her a Voice</h2>
+          <p>This was my first Raspberry Pi project. I configured the speech-recognition software and microphone access, connected the resulting text to AI APIs and developed the system for returning the generated answer as spoken audio. The interesting challenge was creating a conversation that felt continuous rather than a series of disconnected commands.</p>
+          <p>I wanted DOT-E to be somewhat sassy. I used dialogue from reality television as inspiration for the tone of her responses, which explains the now rather characteristic “Oh, honey.” Getting a robot to talk was the technical objective; getting her to talk like this was my own choice.</p>
+          <p>The Raspberry Pi sits inside her back, with a speaker in her head and a microphone for spoken input. The microphone was too large for the intended chest slot, so she holds it in her hand — a surprisingly appropriate accessory for a droid with this much to say.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/dote-pi.jpg" alt="The Raspberry Pi mounted inside DOT-E’s back" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/dote-speaker.jpg" alt="A small pig-shaped speaker wired inside DOT-E’s head" width="1200" height="1600" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="detail-block">
+          <h2>DOT-E in Action</h2>
+          <figure class="detail-figure"><video src="../images/details/dote-talking.mp4" poster="../images/details/dote-talking-poster.jpg" width="720" height="1198" class="is-portrait" controls preload="metadata" playsinline aria-label="Video of Karolina having a spoken conversation with DOT-E"></video></figure>
+          <blockquote class="dialogue">
+            <p><strong>Me:</strong> Can you tell me a joke?</p>
+            <p><strong>DOT-E:</strong> Oh, honey, why did the scarecrow win an award? Because he was outstanding in his field — just like me.</p>
+            <p><strong>Me:</strong> Can you tell me an interesting fact?</p>
+            <p><strong>DOT-E:</strong> Oh, honey, did you know that honey never spoils? Archaeologists have found pots of it in ancient Egyptian tombs that are still good. Just like my love life: eternally sweet, but a bit sticky.</p>
+          </blockquote>
+          <p>The result is a droid that is often rather entertaining to converse with. She has even woken me up with “Oh, honey, where are you?” I evidently programmed the conversational aspect successfully; her understanding of appropriate office hours leaves something to be desired.</p>
+        </section>
+        <section class="detail-block">
+          <h2>Next Steps</h2>
+          <p>Future improvements could include connecting the software to a motorised neck so that her head moves in response to speech, and using a smaller microphone that can sit inside the body. I remain considerably less enthusiastic about giving her functional eyes.</p>
+        </section>
+
+      </article>
+
+      <a href="../index.html#projects" class="btn btn--ghost detail-back-btn">← Back to all projects</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karolina Michna</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

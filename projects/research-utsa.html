@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swarm Robotics & Collective Behaviour — Karolina Michna</title>
+  <meta name="description" content="At the Walton Lab at the University of Texas at San Antonio, I investigated how groups of small robots can coordinate their movements and designed much of the experimental infrastructure needed to test them.">
+  <meta name="author" content="Karolina Michna">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='600' fill='%23ffffff'%3EKM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="../index.html#home" class="nav-logo" aria-label="Karolina Michna — home">
+        <span class="nav-logo-mark">KM</span>
+        <span class="nav-logo-text">Karolina Michna</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+        <li><a href="../index.html#about" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="../index.html#research" class="nav-link">Research</a></li>
+        <li><a href="../index.html#education" class="nav-link">Education</a></li>
+        <li><a href="../index.html#awards" class="nav-link">Awards</a></li>
+        <li><a href="../index.html#art" class="nav-link">Art</a></li>
+        <li><a href="../index.html#cv" class="nav-link">Resume</a></li>
+        <li><a href="../index.html#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="detail">
+    <div class="container detail-container">
+
+      <a href="../index.html#research" class="detail-back">← Back to research</a>
+
+      <header class="detail-head">
+        <p class="card-meta">Research · University of Texas at San Antonio · July 2025</p>
+        <h1 class="detail-title">Swarm Robotics &amp; Collective Behaviour</h1>
+        <p class="detail-lead">At the Walton Lab at the University of Texas at San Antonio, I investigated how groups of small robots can coordinate their movements and designed much of the experimental infrastructure needed to test them.</p>
+        <ul class="tags"><li>Swarm Robotics</li><li>CAD</li><li>3D Printing</li><li>Experimental Design</li></ul>
+      </header>
+
+      <figure class="detail-hero"><img src="../images/details/utsa-hero.jpg" alt="Karolina working with e-puck robots at a laptop in the Walton Lab" width="1600" height="1200"></figure>
+
+      <article class="detail-body">
+        <section class="detail-block">
+          <h2>Overview</h2>
+          <p>At the Walton Lab, I worked on swarm robotics under Dr Claire Walton, alongside PhD researcher Han Zhifeng. I experimented with coordination across ten e-puck robots, explored behaviours on Elisa robots and developed preliminary control code for a proposed 1,000-Kilobot system. I explored obstacle avoidance, line following and collaborative object manipulation, with the laboratory's 16-camera OptiTrack system enabling position tracking during experiments. My work, including the construction of experimental infrastructure, is documented in <em>Investigation into SWARM Robot Computing</em>.</p>
+          <p>Before moving to hardware, I also worked on simulations of the robots’ behaviour, developing pen-pushing mechanisms, in which robots cooperate to move an object across the arena, and obstacle avoidance, so that they could navigate around each other and the arena boundaries.</p>
+        </section>
+        <section class="detail-block">
+          <h2>Charging Stations</h2>
+          <p>A recurring problem with our e-pucks was that they ran out of charge during experiments, which is inconvenient for one robot and considerably more so for ten. I designed a docking station in CAD with recesses matching the wheel geometry, so the robots could remain in place while charging. It took three iterations to achieve the required fit.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/utsa-dock-black.jpg" alt="An early black 3D-printed docking station prototype" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/utsa-dock-white.jpg" alt="A refined white docking station shaped to the e-puck’s wheels" width="1200" height="1600" loading="lazy"></figure>
+          </div>
+          <p>This was also my introduction to 3D printing, including slicer settings, print optimisation and the joys of clearing a clogged nozzle. I reduced the print time of the final dock to approximately 58 minutes. To create a 3 × 4 array, I combined docks into rows of four and designed a CNC-cut baseplate to hold them in position.</p>
+          <figure class="detail-figure"><img src="../images/details/utsa-docks.jpg" alt="Twelve docking stations arranged in rows on a purple baseplate" width="1600" height="1200" loading="lazy"></figure>
+        </section>
+        <section class="detail-block">
+          <h2>Arena Rims</h2>
+          <p>I developed removable magnetic boundaries to prevent the e-pucks from driving off the table. Magnets embedded along its edges held strips of zinc-coated, ferromagnetic metal that I cut, sanded, painted and sealed to fit the arena. The idea was to make the sides secure during an experiment but easy to remove when accessing the table.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/utsa-rim-paint.jpg" alt="Karolina spray-painting the metal rim strips black" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/utsa-magnet.jpg" alt="A magnet set into the edge of the arena table" width="1200" height="1600" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="detail-block">
+          <h2>A Second Arena</h2>
+          <p>To increase the space available for experiments, I converted a second lab table of the same height into an additional arena. Matte-black rims minimised interference with camera tracking, while a glossy whiteboard surface provided low rolling resistance and a high-contrast background for the robots.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/utsa-table-sand.jpg" alt="Karolina sanding the old lab table" width="1200" height="1600" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 1.333 1 0;"><img src="../images/details/utsa-table-paint.jpg" alt="Karolina spray-painting the second arena’s frame matte black" width="1600" height="1200" loading="lazy"></figure>
+          </div>
+        </section>
+        <section class="detail-block">
+          <h2>The Arena in Use</h2>
+          <p>The completed arenas were subsequently used for swarm experiments. The new surfaces and removable boundaries made it possible to observe the robots' movement patterns while keeping the participants — all of whom were extremely small and unreasonably fond of exploring table edges — safely within the experimental area.</p>
+          <figure class="detail-figure"><video class="is-portrait" src="../images/details/utsa-run-1.mp4" poster="../images/details/utsa-run-1-poster.jpg" width="720" height="1280" autoplay muted loop playsinline controls preload="metadata" aria-label="Video of two e-puck robots driving across the white arena"></video></figure>
+        </section>
+
+        <section class="detail-block">
+          <h2>Reflection</h2>
+          <p>The magnetic rims achieved the intended removability but were not quite as rigid as I would have liked. In a subsequent iteration, I would use aluminium profiles with embedded magnets corresponding to those along the table's edges, rather than relying on thin metal strips.</p>
+        </section>
+
+      </article>
+
+      <a href="../index.html#research" class="btn btn--ghost detail-back-btn">← Back to research</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karolina Michna</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

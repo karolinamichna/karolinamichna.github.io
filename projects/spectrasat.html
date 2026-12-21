@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAOS — SpectraSat — Karolina Michna</title>
+  <meta name="description" content="I work on SpectraSat, Caltech Air and Outer Space&#x27;s 3U CubeSat project, developed for NASA&#x27;s Space to Soil Challenge. My contributions span mechanical design, prototyping and testing, with a particular focus on the infrastructure needed to assemble and operate the system.">
+  <meta name="author" content="Karolina Michna">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='600' fill='%23ffffff'%3EKM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="../index.html#home" class="nav-logo" aria-label="Karolina Michna — home">
+        <span class="nav-logo-mark">KM</span>
+        <span class="nav-logo-text">Karolina Michna</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+        <li><a href="../index.html#about" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="../index.html#research" class="nav-link">Research</a></li>
+        <li><a href="../index.html#education" class="nav-link">Education</a></li>
+        <li><a href="../index.html#awards" class="nav-link">Awards</a></li>
+        <li><a href="../index.html#art" class="nav-link">Art</a></li>
+        <li><a href="../index.html#cv" class="nav-link">Resume</a></li>
+        <li><a href="../index.html#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="detail">
+    <div class="container detail-container">
+
+      <a href="../index.html#projects" class="detail-back">← Back to projects</a>
+
+      <header class="detail-head">
+        <p class="card-meta">Space Systems · Caltech · 2026</p>
+        <h1 class="detail-title">CAOS — SpectraSat</h1>
+        <p class="detail-lead">I work on SpectraSat, Caltech Air and Outer Space's 3U CubeSat project, developed for NASA's Space to Soil Challenge. My contributions span mechanical design, prototyping and testing, with a particular focus on the infrastructure needed to assemble and operate the system.</p>
+        <ul class="tags"><li>CubeSat</li><li>CAD</li><li>3D Printing</li><li>Structures</li><li>Testing</li></ul>
+      </header>
+
+      <figure class="detail-hero"><img src="../images/details/cubesat-hero.jpg" alt="CAD render of the CERES flight train: the 3U CubeSat below a yaw tower, with three radar reflectors on arms" width="1526" height="896"></figure>
+
+      <article class="detail-body">
+        <section class="detail-block">
+          <h2>Overview</h2>
+          <p>CERES (CubeSat for Earth Resource and Ecosystem Sensing) investigates how multispectral imagery can be used to assess the health of cover crops. These crops protect farmland between harvests, but approximately one in three plantings fails, making early detection of poor crop establishment particularly valuable.</p>
+          <p>The satellite's in-house multispectral imager is intended to photograph fields, after which onboard algorithms identify cloud cover, calculate spectral indices and classify crop condition. Rather than transmitting every raw image immediately, the system prioritises its most useful findings for transmission to the ground and retains the original imagery onboard.</p>
+          <figure class="detail-figure"><img src="../images/details/cubesat-balloon.jpg" alt="A white high-altitude balloon rising into a clear blue sky" width="1400" height="1222" class="is-portrait" loading="lazy"></figure>
+          <p>Our planned first flight is not to orbit but into the stratosphere, aboard a high-altitude balloon. Over approximately six hours at 80,000–100,000 ft, the team intends to validate stabilised imaging, onboard processing, deployable solar panels and two-way communication before recovering the CubeSat by parachute.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>The Structure</h2>
+          <p>The 3U bus is nominally 10 × 10 × 30 cm, with a 6061-T6 aluminium frame designed for manufacture in Caltech's mechanical engineering shop. Its symmetric internal layout positions the shortwave-infrared imager at one end and an infrared imager at the other, with batteries and avionics concentrated in the centre to help balance the assembly.</p>
+          <figure class="detail-figure"><img src="../images/details/cubesat-frame.jpg" alt="Labelled CAD of the 3U frame, showing corner rails, X-spoke side panels, lightening holes, module joints, hinges and a stowed solar panel" width="1162" height="428" loading="lazy"></figure>
+          <p>The panels are held in compression by M3 threaded rods and damped with fluorosilicone washers. The internal deck plates mount along these same rods and are secured by nuts, providing a consistent interface between the frame and the individual modules.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 1.206 1 0;"><img src="../images/details/cubesat-battery-bay.jpg" alt="Labelled CAD of the central battery and avionics module, with battery packs, EPS board, M3 lead screws and vents" width="643" height="533" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 1.257 1 0;"><img src="../images/details/cubesat-swir.jpg" alt="Labelled CAD of the shortwave-infrared imager module, with insulation lining, SWIR detector and standoffs on lead rails" width="656" height="522" loading="lazy"></figure>
+          </div>
+          <h3>Surviving the Landing</h3>
+          <p>The CubeSat has an estimated mass of 3.11 kg; the complete balloon flight train weighs 5.45 kg. To limit deceleration to 25.5 g at a landing speed of 5 m/s, the design incorporates corner protectors with approximately 50 mm of crush travel. The calculated corner-post load is 682 N, including a safety factor of 2, compared with an Euler buckling load of approximately 98 kN. Vent holes and threadlocker address two less conspicuous problems: pressure differentials and vibration-induced loosening.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>A 3D-Printed Mock-up</h2>
+          <p>To check assembly and clearances before aluminium machining, I converted the flight CAD into a 3D-printable version of the bus frame and deployable wings. The mock-up consists of 61 PETG or PLA+ parts, assembled with M3 rods and nuts to reproduce the actual frame's mounting system. It also incorporates hinged wings, torsion springs and a Dyneema retention loop, allowing the assembly concept to be evaluated physically.</p>
+          <figure class="detail-figure"><img src="../images/details/cubesat-mockup.jpg" alt="Side and top views of the 3D-printable CubeSat mock-up, with grey plates, dark corner posts, blue wings and orange hinges" width="1006" height="461" loading="lazy"></figure>
+        </section>
+
+        <section class="detail-block">
+          <h2>Battery Modules</h2>
+          <p>I designed a printed battery enclosure for the central bay, accommodating two stacked 12 V, 5,200 mAh packs. Thin Kapton heaters above and below the cells are intended to address the low temperatures of the stratosphere, while a side channel and grooves in the enclosure route the battery and heater leads without obstructing assembly.</p>
+          <figure class="detail-figure"><img src="../images/details/cubesat-battery-module.jpg" alt="CAD views of the printed battery module: the open-top body, its underside with nut traps, and the lid" width="1058" height="395" loading="lazy"></figure>
+          <figure class="detail-figure"><img src="../images/details/cubesat-battery-section.jpg" alt="Cross-sections of the battery module showing two stacked packs, heaters on top and bottom, and the wire channel" width="1600" height="798" loading="lazy"></figure>
+          <p>The housing and lid are clamped together by four M3 rods passing through the corner columns. The complete module mounts on a 110 × 110 mm shelf, which is secured to the bus's four threaded rods by nuts above and below each tab.</p>
+          <figure class="detail-figure"><img src="../images/details/cubesat-battery-shelf.jpg" alt="Top view of the battery shelf with corner tabs and wire slots, and the battery module mounted on it on four M3 lead screws" width="1283" height="762" loading="lazy"></figure>
+        </section>
+
+        <section class="detail-block">
+          <h2>Deployable Solar Panels</h2>
+          <p>The two deployable wings each carry a pair of Voltaic P124 solar panels. The design uses a burn-wire release to free the retained wings, after which torsion hinges deploy them to their intended 90° position. Rotary dampers limit deployment speed.</p>
+          <h3>My Holder Design</h3>
+          <p>My proposed holder accommodated two stacked panels in three printed parts, connected by interlocking, jigsaw-like tabs. The lower piece supports the first panel, the upper piece slots into it and a lid completes the assembly; a printed hinge connects the holder to the wing. The team ultimately selected a different design, but this iteration was useful for exploring modular assembly and panel retention.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 1.378 1 0;"><img src="../images/details/cubesat-holder-render.jpg" alt="CAD render of the bottom solar panel holder frame with its hinge flange" width="1279" height="928" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 1.138 1 0;"><img src="../images/details/cubesat-holder-drawing.jpg" alt="Assembly drawing of the modular solar panel holder with two stacked panels, puzzle joint detail and parts list" width="1885" height="1657" loading="lazy"></figure>
+          </div>
+          <figure class="detail-figure"><img src="../images/details/cubesat-hinge.jpg" alt="CAD of the printed hinge, shown flat, folded to 90 degrees and as a close-up of the knuckle" width="1158" height="404" loading="lazy"></figure>
+        </section>
+
+        <section class="detail-block">
+          <h2>Testing</h2>
+          <p>The flight hardware must demonstrate reliable operation under conditions considerably less forgiving than those of the workshop. The following are the team's planned tests and acceptance criteria, not completed test results:</p>
+          <ul class="detail-list">
+            <li><strong>Thermal vacuum:</strong> Operate for two hours at 1.2 kPa and −56 °C.</li>
+            <li><strong>Cold wing test:</strong> Expose the solar panels to −56 °C without cracking.</li>
+            <li><strong>Deployment:</strong> Achieve 20 successful deployments out of 20, under both warm and cold conditions.</li>
+            <li><strong>Drop:</strong> Demonstrate no damage after a 1.3 m drop onto soil and subsequently concrete.</li>
+            <li><strong>Vibration:</strong> Verify that fasteners remain secure after vibration-plate testing.</li>
+            <li><strong>Day in the life:</strong> Complete a three-hour operating sequence without manual intervention.</li>
+          </ul>
+        </section>
+      </article>
+
+      <a href="../index.html#projects" class="btn btn--ghost detail-back-btn">← Back to all projects</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karolina Michna</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

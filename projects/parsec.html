@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PARSEC — Icarus — Karolina Michna</title>
+  <meta name="description" content="I joined PARSEC&#x27;s Vehicle Engineering structures team in my first year at Caltech to work on Icarus, a student-built rocket designed to take off under its own power and land autonomously. My role is to design and prototype mechanical components and investigate their structural behaviour.">
+  <meta name="author" content="Karolina Michna">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='600' fill='%23ffffff'%3EKM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="../index.html#home" class="nav-logo" aria-label="Karolina Michna — home">
+        <span class="nav-logo-mark">KM</span>
+        <span class="nav-logo-text">Karolina Michna</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+        <li><a href="../index.html#about" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="../index.html#research" class="nav-link">Research</a></li>
+        <li><a href="../index.html#education" class="nav-link">Education</a></li>
+        <li><a href="../index.html#awards" class="nav-link">Awards</a></li>
+        <li><a href="../index.html#art" class="nav-link">Art</a></li>
+        <li><a href="../index.html#cv" class="nav-link">Resume</a></li>
+        <li><a href="../index.html#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="detail">
+    <div class="container detail-container">
+
+      <a href="../index.html#projects" class="detail-back">← Back to projects</a>
+
+      <header class="detail-head">
+        <p class="card-meta">Rocketry · Caltech · 2026</p>
+        <h1 class="detail-title">PARSEC — Icarus</h1>
+        <p class="detail-lead">I joined PARSEC's Vehicle Engineering structures team in my first year at Caltech to work on Icarus, a student-built rocket designed to take off under its own power and land autonomously. My role is to design and prototype mechanical components and investigate their structural behaviour.</p>
+        <ul class="tags"><li>Structures</li><li>CAD</li><li>3D Printing</li><li>ANSYS</li><li>Prototyping</li></ul>
+      </header>
+
+      <figure class="detail-hero"><img src="../images/project-1-1.jpg" alt="PARSEC lander test vehicle with ducted fans and exposed electronics, standing in the lab" width="1350" height="1800" class="is-portrait"></figure>
+
+      <article class="detail-body">
+        <section class="detail-block">
+          <h2>Overview</h2>
+          <p>PARSEC (Propulsion, Aeronautics, and Rocket Systems Engineering at Caltech) is our student rocketry group. Icarus is being developed for the Collegiate Propulsive Lander Challenge, which asks teams to build a rocket capable of taking off, translating and returning to the ground under engine power. No parachute, no tether, just a rather uncompromising engineering problem.</p>
+          <p>Icarus is a pressure-fed liquid oxygen and kerosene lander, approximately 7 ft tall and 620 lb when fully fuelled. Its 675 lbf engine is designed to throttle down to 50% and can be steered through thrust vector control, supplemented by small reaction control thrusters. The intended flight is a hop of approximately 200 ft, with almost all of the hardware designed and manufactured in-house.</p>
+          <figure class="detail-figure"><img src="../images/details/parsec-icarus-cad.jpg" alt="CAD render of the Icarus lander: two spherical propellant tanks and four green pressurant tanks inside a frame of rods and plates, with the engine at the bottom" width="960" height="1438" class="is-portrait" loading="lazy"></figure>
+          <p>My work sits within Vehicle Engineering, specifically the structures team. Our responsibility is the physical framework to which the other subsystems are attached and through which the loads travel. I have been working on mechanical component design, including a cable tie-down block for the avionics harness, alongside structural simulation in ANSYS. I have also contributed to avionics packaging, considering how circuit boards, enclosures and cable routing interface with the vehicle's structure.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>The Primary Structure</h2>
+          <p>The primary structure consists of five hexagonal rings, each 30 in across and machined from 0.25 in 7075-T6 aluminium, supported by a steel thrust plate. Stainless steel tubular struts connect the rings, while diagonal cross braces stiffen the assembly. The propellant tanks are attached to pinned hardpoints near the centre, and the avionics enclosures mount to the struts.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 1.015 1 0;"><img src="../images/details/parsec-tank-rings.jpg" alt="CAD close-up of a spherical propellant tank held inside the hexagonal rings and tube struts, with a pressurant bottle above" width="1388" height="1368" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 1.107 1 0;"><img src="../images/details/parsec-truss.jpg" alt="CAD of the Icarus truss structure from below, showing the vertical struts, angled braces and thrust plate" width="1404" height="1268" loading="lazy"></figure>
+          </div>
+          <p>Designing the frame requires understanding not only how much load a component experiences, but also how that load reaches it. Engine thrust travels from the thrust plate through the truss, whereas the landing loads enter through the legs and lower rings. The design must tolerate a landing speed of up to 1 m/s with reusable legs and a 1 m drop without tank rupture, while remaining within the vehicle's mass budget.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>Building Towards Flight</h2>
+          <p>Flight is preceded by a substantial amount of ground testing. Monolith, PARSEC's liquid-engine test stand, was designed to withstand at least ten hotfires. The Jet-A and liquid oxygen systems are physically separated, with nitrogen providing tank pressurisation at 500 psi.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 0.563 1 0;"><img src="../images/details/parsec-monolith.jpg" alt="The Monolith test stand outdoors, with its propellant tanks, plumbing and electronics boxes" width="633" height="1124" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 1.041 1 0;"><img src="../images/details/parsec-lox-plate.jpg" alt="A Monolith plumbing plate with valves, pneumatic actuators and stainless steel lines" width="891" height="856" loading="lazy"></figure>
+          </div>
+          <p>The planned campaign for the RUDy engine consists of a cold-flow test followed by 1- and 5-second hotfires. The objective is to establish repeatable ignition behaviour and collect thrust, temperature and pressure measurements against which the team's thermal models can be evaluated.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>The Cable Tie Block</h2>
+          <p>One of my first design tasks was a deceptively small component: securing Icarus's 6-core, 16 AWG shielded electrical harness against the structure. An unsecured cable can move under vibration, introducing wear and unnecessary loads at its connectors. I designed a 3D-printable tie-down block to provide a compact, removable mounting point.</p>
+          <figure class="detail-figure"><img src="../images/details/parsec-tie-block.jpg" alt="Four CAD views of the cable tie block, showing the cable saddle on top, the zip tie tunnel and the counterbored bolt hole" width="1084" height="1062" loading="lazy"></figure>
+          <p>The cable rests in a curved saddle, with a zip tie threaded through a tunnel beneath it. A single #10 bolt passes through a 5.2 mm hole with an 8.8 mm counterbore, allowing the head to sit below the surrounding surface. Chamfered edges reduce interference with the zip tie, while material is removed from the underside where it is not needed to support the mounting bolt.</p>
+          <p>The entire component measures only 14 × 18 × 15 mm, and the geometry is parametric, so it can be resized for different cables and fasteners without rebuilding the model. The design is intended to be validated through pull testing before any claims about its load capacity are made.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>Simulation in ANSYS</h2>
+          <p>The team's structural analyses use ANSYS to evaluate the rings, thrust plate and other load-bearing parts under engine thrust and landing loads. Vibration is also a design consideration: the specified random vibration environment spans 20–2,000 Hz, with 5.57 g<sub>rms</sub> for acceptance and a protoflight target of 7.9 g<sub>rms</sub>. The design aims to keep the vehicle's natural frequencies above 40 Hz.</p>
+          <p>Not every part needs a finite-element model. A first-pass buckling calculation, for instance, gives a critical load of approximately 3,060 lbf for a 0.5 m strut, more than twice its required load. Both analytical calculations and simulations help identify where the structure may be unnecessarily heavy and where additional reinforcement is warranted.</p>
+        </section>
+      </article>
+
+      <a href="../index.html#projects" class="btn btn--ghost detail-back-btn">← Back to all projects</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karolina Michna</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

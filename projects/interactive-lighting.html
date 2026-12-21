@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Lighting Installations — Karolina Michna</title>
+  <meta name="description" content="During my summer mechatronics internship at Luxamour in Berlin, I worked on lighting installations that respond to their surroundings, investigating sensor-based interaction and developing the reflector geometries that give each installation its visual character.">
+  <meta name="author" content="Karolina Michna">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='600' fill='%23ffffff'%3EKM%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a href="../index.html#home" class="nav-logo" aria-label="Karolina Michna — home">
+        <span class="nav-logo-mark">KM</span>
+        <span class="nav-logo-text">Karolina Michna</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../index.html#home" class="nav-link">Home</a></li>
+        <li><a href="../index.html#about" class="nav-link">About</a></li>
+        <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+        <li><a href="../index.html#research" class="nav-link">Research</a></li>
+        <li><a href="../index.html#education" class="nav-link">Education</a></li>
+        <li><a href="../index.html#awards" class="nav-link">Awards</a></li>
+        <li><a href="../index.html#art" class="nav-link">Art</a></li>
+        <li><a href="../index.html#cv" class="nav-link">Resume</a></li>
+        <li><a href="../index.html#contact" class="nav-link nav-link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="detail">
+    <div class="container detail-container">
+
+      <a href="../index.html#projects" class="detail-back">← Back to projects</a>
+
+      <header class="detail-head">
+        <p class="card-meta">Mechatronics · Internship · Luxamour · 2026</p>
+        <h1 class="detail-title">Interactive Lighting Installations</h1>
+        <p class="detail-lead">During my summer mechatronics internship at Luxamour in Berlin, I worked on lighting installations that respond to their surroundings, investigating sensor-based interaction and developing the reflector geometries that give each installation its visual character.</p>
+        <ul class="tags"><li>Radar &amp; LiDAR</li><li>Parametric CAD</li><li>3D Printing</li><li>Soldering</li><li>Experimental Design</li></ul>
+      </header>
+
+      <figure class="detail-hero"><img src="../images/project-3-1.jpg" alt="Karolina holding a glowing 3D-printed reflector prototype from the interactive lighting installation" width="1192" height="1330" class="is-portrait"></figure>
+
+      <article class="detail-body">
+        <section class="detail-block">
+          <h2>Overview</h2>
+          <p>Luxamour's installation combined networked lighting with radar and LiDAR so that movement around the artwork could influence its behaviour. My work involved evaluating the sensing approaches and developing the physical reflectors, an interesting combination of mechanical design, optics and electronics.</p>
+          <figure class="detail-figure"><img src="../images/details/lighting-reflector.jpg" alt="Karolina holding a leaf-shaped reflector prototype lit by a blue LED strip" width="1600" height="1336" loading="lazy"></figure>
+        </section>
+
+        <section class="detail-block">
+          <h2>Sensing: LiDAR vs Radar</h2>
+          <p>For the installation to respond to people, it first has to detect them. I tested both LiDAR and mmWave radar sensors to compare how reliably each could track movement around the artwork.</p>
+          <p>For the radar, I built a complete signal chain: an EDV11P mmWave radar reports the position of people in the room to an ESP32 microcontroller, which decodes the radar’s binary protocol and passes the data to a Python viewer that plots each person live. When the radar refused its sensitivity settings, I logged the raw serial traffic and traced the problem to the unit’s firmware rather than to our commands, then wrote up the evidence for the manufacturer.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>Parametric Reflectors</h2>
+          <p>Rather than manually remodelling every reflector, I developed a parametric generator that enables geometry to be adjusted and exported as STL files, alongside simulations of the resulting light distribution. I then 3D printed prototypes, modified circuits, soldered assemblies and documented the designs so that the process could be repeated.</p>
+          <p>Each reflector went through several 3D-printed prototypes. Printing, lighting and comparing successive versions showed how small changes in curvature and depth altered the spread of light, and fed back into the next iteration of the generator.</p>
+          <div class="detail-pair">
+            <figure class="detail-figure" style="flex: 1.967 1 0;"><img src="../images/details/lighting-leaf-cad.jpg" alt="CAD model of the leaf-shaped reflector with its LED rail" width="1475" height="750" loading="lazy"></figure>
+            <figure class="detail-figure" style="flex: 0.750 1 0;"><img src="../images/details/lighting-printing.jpg" alt="A reflector being 3D printed in white filament" width="1200" height="1600" loading="lazy"></figure>
+          </div>
+          <p>Sometimes the most useful improvement is one millimetre. The original LED clip had an 11 mm slot for a 10 mm strip, allowing the strip to move inside the reflector. Reducing the slot width to 10 mm produced a much more secure fit.</p>
+          <figure class="detail-figure"><img src="../images/details/lighting-clip-section.jpg" alt="Cross-section diagram of the LED clip, comparing the supplied 11 mm slot with the new 10 mm slot around a 10 by 2 mm LED strip" width="1324" height="504" loading="lazy"></figure>
+        </section>
+
+        <section class="detail-block">
+          <h2>The Reflective Tile Study</h2>
+          <p>A reflective surface that looks promising by eye is not necessarily the one that directs the most light where it is needed. I designed a comparative experiment using twelve 40 × 40 mm test tiles in PETG, ASA, ABS and metallic PLA, with different surface treatments and coatings. A PETG tile covered with a mirror sticker served as the reference.</p>
+          <figure class="detail-figure"><img src="../images/details/lighting-tiles.jpg" alt="Numbered 3D-printed test tiles for comparing reflector shape and reflectivity, beside an LED strip" width="1200" height="1600" class="is-portrait" loading="lazy"></figure>
+          <div class="detail-table-wrap">
+            <table class="detail-table">
+              <thead><tr><th>Tile</th><th>Material</th><th>Treatment</th><th>Finish</th></tr></thead>
+              <tbody>
+              <tr><td>0</td><td>PETG + mirror sticker (reference)</td><td>—</td><td>—</td></tr>
+              <tr><td>1</td><td>PETG</td><td>—</td><td>Mirror glaze 1</td></tr>
+              <tr><td>2</td><td>PETG</td><td>—</td><td>Mirror glaze 2</td></tr>
+              <tr><td>3</td><td>ASA</td><td>Acetone smoothing</td><td>—</td></tr>
+              <tr><td>4</td><td>ABS</td><td>Acetone smoothing</td><td>—</td></tr>
+              <tr><td>5</td><td>ASA</td><td>Acetone smoothing</td><td>Best mirror glaze</td></tr>
+              <tr><td>6</td><td>ABS</td><td>Acetone smoothing</td><td>Best mirror glaze</td></tr>
+              <tr><td>7</td><td>PETG</td><td>Brush-on resin</td><td>Mirror glaze 1</td></tr>
+              <tr><td>8</td><td>PETG</td><td>Brush-on resin</td><td>Mirror glaze 2</td></tr>
+              <tr><td>9</td><td>PLA, white metallic</td><td>Brush-on resin</td><td>—</td></tr>
+              <tr><td>10</td><td>PLA, silver metallic</td><td>Brush-on resin</td><td>—</td></tr>
+              <tr><td>11</td><td>PLA, white metallic</td><td>Ironing</td><td>—</td></tr>
+              <tr><td>12</td><td>PLA, silver metallic</td><td>Ironing</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>To isolate the effect of the surface finishes, I kept the tile geometry, nozzle, slicer settings and print orientation consistent. I also standardised the treatment procedures, coating counts and curing conditions, so differences between tiles could be attributed more confidently to the variables being investigated.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>The Test Rig</h2>
+          <p>The test rig is intended to measure relative specular reflectivity, meaning the amount of light returning in the mirror-reflection direction rather than being scattered. I designed a light-tight enclosure with a light source and a digital sensor (TSL2591 or BH1750) positioned on opposite sides of the sample at 45°. A registered tray and rigid baseboard keep the sample, source and sensor in the same relative positions between measurements.</p>
+          <p>The measurement scale uses darkness as zero and the mirror reference as 100. Repeated readings are averaged to obtain a relative score for each tile; these scores compare reflectivity within this setup rather than representing absolute optical reflectance.</p>
+        </section>
+
+        <section class="detail-block">
+          <h2>Limitations</h2>
+          <p>The principal limitation of the setup is the flashlight: its diverging beam produces a broader reflection than an ideal collimated source. The experiment is therefore better suited to identifying clear differences between finishes than confidently ranking surfaces with nearly identical reflectivity.</p>
+        </section>
+
+      </article>
+
+      <a href="../index.html#projects" class="btn btn--ghost detail-back-btn">← Back to all projects</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Karolina Michna</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
