@@ -1806,3 +1806,14 @@ h1, h2, h3, h4, h5 { color: var(--color-text); }
 .dialogue { background: var(--color-surface); border-color: var(--yellow); }
 a { color: inherit; }
 ::selection { background: var(--yellow); color: #0e1116; }
+
+/* ================= NAVY & GOLD SCHEME ================= */
+:root {
+  --yellow:#f5c542; --color-bg:#0a1628; --color-bg-alt:#0e1d33; --color-surface:#12243f;
+  --color-text:#eef2f8; --color-text-muted:#9fb0c8; --color-border:#1f3557;
+  --color-accent:var(--yellow); --color-accent-soft:rgba(245,197,66,0.12); --color-placeholder:#152a49;
+}
+.site-header { background: rgba(10,22,40,0.85); }
+.hero::before { background: radial-gradient(ellipse at 30% 40%, rgba(10,22,40,0.2) 0%, rgba(10,22,40,0.85) 60%, var(--color-bg) 85%); }
+.nav-logo-mark, .btn--primary:hover, .nav-link--cta:hover, .nav-link--cta.is-active, ::selection { color:#0a1628; }
+.gallery-btn { background: rgba(10,22,40,0.85); }
